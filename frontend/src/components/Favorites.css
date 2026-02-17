@@ -1,0 +1,78 @@
+.favorites-container {
+    padding: 1.5rem;
+    max-width: 350px;
+}
+
+.favorites-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.favorite-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-smooth);
+}
+
+.favorite-item:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.favorite-location {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    cursor: pointer;
+    text-align: left;
+    padding: 0;
+    font-family: inherit;
+}
+
+.favorite-location:hover .favorite-city {
+    color: #667eea;
+}
+
+.favorite-city {
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color var(--transition-fast);
+}
+
+.favorite-country {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.btn-remove {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: all var(--transition-smooth);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-remove:hover {
+    background: rgba(245, 87, 108, 0.1);
+    color: #f5576c;
+}
+
+@media (max-width: 768px) {
+    .favorites-container {
+        max-width: 100%;
+    }
+}

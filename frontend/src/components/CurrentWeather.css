@@ -1,0 +1,126 @@
+.current-weather {
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.weather-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+}
+
+.city-name {
+    font-size: 2rem;
+    margin-bottom: 0.25rem;
+}
+
+.weather-description {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    text-transform: capitalize;
+}
+
+.favorite-btn {
+    background: var(--card-bg);
+    transition: all var(--transition-smooth);
+}
+
+.favorite-btn:hover {
+    background: var(--card-hover);
+    transform: scale(1.1);
+}
+
+.weather-main {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.temperature-section {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.temperature-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.temperature {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1;
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.feels-like {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-smooth);
+}
+
+.detail-item:hover {
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateY(-2px);
+}
+
+.detail-item svg {
+    color: var(--text-secondary);
+}
+
+.detail-item>div {
+    display: flex;
+    flex-direction: column;
+}
+
+.detail-label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 0.25rem;
+}
+
+.detail-value {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+    .current-weather {
+        padding: 1.5rem;
+    }
+
+    .temperature-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .temperature {
+        font-size: 3rem;
+    }
+
+    .weather-details {
+        grid-template-columns: 1fr;
+    }
+}
